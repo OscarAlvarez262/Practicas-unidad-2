@@ -24,12 +24,19 @@ Documento de apoyo con explicaciones y ejemplos de cada práctica.
 🚀 Temas Abordados
 
 •	Tipos de datos y variables
+
 •	Entrada y salida de información
+
 •	Estructuras condicionales (if, elif, else)
+
 •	Bucles (for, while)
+
 •	Listas, tuplas y diccionarios
+
 •	Funciones y modularización
+
 •	Validación de datos y manejo de errores
+
 •	Recursividad básica
 
 🛠️ Requisitos para Ejecutar
